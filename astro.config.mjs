@@ -39,6 +39,7 @@ export default defineConfig({
           items: [
             'manual',
             'manual/common-parts',
+            'manual/player',
             {
               label: 'Scripted Speech',
               items: [
@@ -53,13 +54,16 @@ export default defineConfig({
               items: [
                 'manual/spontaneous-speech/answer',
                 'manual/spontaneous-speech/transcribe',
+                'manual/spontaneous-speech/review',
                 'manual/spontaneous-speech/question',
                 'manual/spontaneous-speech/validate',
+                'manual/spontaneous-speech/record',
               ],
             },
             {
               label: 'Your profile',
               items: [
+                'manual/profile/profile',
                 'manual/profile/languages',
                 'manual/profile/dashboard',
                 'manual/profile/download',
@@ -68,8 +72,14 @@ export default defineConfig({
             },
             {
               label: 'Forms',
-              items: ['manual/forms/contact', 'manual/forms/dataset-request', 'manual/forms/apply'],
+              items: [
+                'manual/forms/contact',
+                'manual/forms/dataset-request',
+                'manual/forms/apply',
+                'manual/forms/report',
+              ],
             },
+            { label: 'Advanced', items: ['manual/advanced/player', 'manual/advanced/text-checks'] },
           ],
         },
         { label: 'About', items: ['about', 'about/partnerships'] },

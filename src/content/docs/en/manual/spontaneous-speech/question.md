@@ -21,3 +21,4 @@ Only moderators can use this page. Others see "Not enough rights to use this act
 - Ask about everyday life, not about private things.
 - Keep each question short and easy to answer.
 - Rules for questions: [Question Collection](../../contribute/guidelines/questions.md).
+- A question is marked or refused: [Text checks](../advanced/text-checks.md#common).
