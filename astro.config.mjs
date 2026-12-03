@@ -32,6 +32,11 @@ export default defineConfig({
       },
       social: [{ icon: 'github', label: 'GitHub', href: repo }],
       editLink: { baseUrl: `${repo}/edit/main/` },
+      // The date of each page's newest commit, so the site build needs the full Git history.
+      lastUpdated: true,
+      // The release stage of each page (src/stages/pages.json): the line under its title and the Beta marks.
+      components: { PageTitle: './src/components/PageTitle.astro' },
+      routeMiddleware: './src/stages/route-middleware.mjs',
       sidebar: [
         { label: 'Home', slug: '' },
         {

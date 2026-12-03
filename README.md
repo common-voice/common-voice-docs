@@ -31,6 +31,8 @@ The pages are written in English, in `src/content/docs/en/`. Each other language
 | `src/content/docs/images/shared/`   | Images without words, used by every language                                                        |
 | `src/content/docs/images/<code>/`   | Images with words in them, one copy per language, English as the fallback                           |
 | `public/files/`                     | Downloads the pages link to                                                                         |
+| `src/content/i18n/<code>.json`      | The words the site adds itself, such as "Planned", one file per language, English as the fallback   |
+| `src/stages/pages.json`             | The release stage of each manual page (see [Page stages](#stages))                                  |
 | `src/assets/brand/`                 | Common Voice artwork for pages and components (see [Brand assets](#brand-assets))                   |
 | `public/docs/`                      | The [public API reference](https://common-voice.github.io/common-voice-docs/docs/openapi-docs.html) |
 
@@ -46,7 +48,20 @@ The pages are written in English, in `src/content/docs/en/`. Each other language
 
 - The manual is in `src/content/docs/en/manual/`: short bullets, one image per part of a page, circled numbers in the image and in the text.
 - Write an image as its light file: `![Alt text](../../images/en/manual/<section>/<name>-desktop-light.png)`. The build adds its `-dark.png` twin and shows the one that matches the site theme.
-- The images are made outside this repo, from MONO's capture project. `pnpm manual:images` copies the finished ones from the captures folder (`MCV_DOCS_CAPTURES`) into `src/content/docs/images/en/manual/`.
+- The images are screenshots of the app, made outside this repo and placed in `src/content/docs/images/en/manual/`.
+
+## Page stages {#stages}
+
+Every manual page states how far its feature is, in `src/stages/pages.json`. The site shows it in every language, so the pages themselves do not change when a feature moves. `pnpm check` fails when a manual page has no record.
+
+| Record                                                           | When                                     | The page shows                                                 |
+| ---------------------------------------------------------------- | ---------------------------------------- | -------------------------------------------------------------- |
+| `{ "stage": "planned" }`                                         | not yet introduced to anyone             | "Planned" under the title                                      |
+| `{ "stage": "beta", "introduced": "2.1.0" }`                     | in use as a trial, a closed one included | "BETA" at the top and on the menu item; "Introduced in v2.1.0" |
+| `{ "stage": "open", "introduced": "2.1.0" }`                     | open to everyone                         | "Introduced in v2.1.0"                                         |
+| `{ "stage": "open", "introduced": "2.1.0", "updated": "2.3.0" }` | what the page describes changed later    | "Updated in v2.3.0"                                            |
+
+The version is the app's.
 
 ## Brand assets {#brand-assets}
 
