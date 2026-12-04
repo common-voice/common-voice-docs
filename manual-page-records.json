@@ -1,0 +1,317 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "page": "manual",
+      "scenarios": null,
+      "sources": null,
+      "routes": null,
+      "keys": null,
+      "languages": {
+        "en": {
+          "blob": null,
+          "checked": null
+        }
+      }
+    },
+    {
+      "page": "manual/advanced/player",
+      "scenarios": null,
+      "sources": null,
+      "routes": null,
+      "keys": null,
+      "languages": {
+        "en": {
+          "blob": null,
+          "checked": null
+        }
+      }
+    },
+    {
+      "page": "manual/advanced/text-checks",
+      "scenarios": null,
+      "sources": null,
+      "routes": null,
+      "keys": null,
+      "languages": {
+        "en": {
+          "blob": null,
+          "checked": null
+        }
+      }
+    },
+    {
+      "page": "manual/common-parts",
+      "scenarios": null,
+      "sources": null,
+      "routes": null,
+      "keys": null,
+      "languages": {
+        "en": {
+          "blob": null,
+          "checked": null
+        }
+      }
+    },
+    {
+      "page": "manual/forms/apply",
+      "scenarios": null,
+      "sources": null,
+      "routes": null,
+      "keys": null,
+      "languages": {
+        "en": {
+          "blob": null,
+          "checked": null
+        }
+      }
+    },
+    {
+      "page": "manual/forms/contact",
+      "scenarios": null,
+      "sources": null,
+      "routes": null,
+      "keys": null,
+      "languages": {
+        "en": {
+          "blob": null,
+          "checked": null
+        }
+      }
+    },
+    {
+      "page": "manual/forms/dataset-request",
+      "scenarios": null,
+      "sources": null,
+      "routes": null,
+      "keys": null,
+      "languages": {
+        "en": {
+          "blob": null,
+          "checked": null
+        }
+      }
+    },
+    {
+      "page": "manual/forms/report",
+      "scenarios": null,
+      "sources": null,
+      "routes": null,
+      "keys": null,
+      "languages": {
+        "en": {
+          "blob": null,
+          "checked": null
+        }
+      }
+    },
+    {
+      "page": "manual/player",
+      "scenarios": null,
+      "sources": null,
+      "routes": null,
+      "keys": null,
+      "languages": {
+        "en": {
+          "blob": null,
+          "checked": null
+        }
+      }
+    },
+    {
+      "page": "manual/profile/dashboard",
+      "scenarios": null,
+      "sources": null,
+      "routes": null,
+      "keys": null,
+      "languages": {
+        "en": {
+          "blob": null,
+          "checked": null
+        }
+      }
+    },
+    {
+      "page": "manual/profile/delete",
+      "scenarios": null,
+      "sources": null,
+      "routes": null,
+      "keys": null,
+      "languages": {
+        "en": {
+          "blob": null,
+          "checked": null
+        }
+      }
+    },
+    {
+      "page": "manual/profile/download",
+      "scenarios": null,
+      "sources": null,
+      "routes": null,
+      "keys": null,
+      "languages": {
+        "en": {
+          "blob": null,
+          "checked": null
+        }
+      }
+    },
+    {
+      "page": "manual/profile/languages",
+      "scenarios": null,
+      "sources": null,
+      "routes": null,
+      "keys": null,
+      "languages": {
+        "en": {
+          "blob": null,
+          "checked": null
+        }
+      }
+    },
+    {
+      "page": "manual/profile/profile",
+      "scenarios": null,
+      "sources": null,
+      "routes": null,
+      "keys": null,
+      "languages": {
+        "en": {
+          "blob": null,
+          "checked": null
+        }
+      }
+    },
+    {
+      "page": "manual/scripted-speech/listen",
+      "scenarios": null,
+      "sources": null,
+      "routes": null,
+      "keys": null,
+      "languages": {
+        "en": {
+          "blob": null,
+          "checked": null
+        }
+      }
+    },
+    {
+      "page": "manual/scripted-speech/review",
+      "scenarios": null,
+      "sources": null,
+      "routes": null,
+      "keys": null,
+      "languages": {
+        "en": {
+          "blob": null,
+          "checked": null
+        }
+      }
+    },
+    {
+      "page": "manual/scripted-speech/speak",
+      "scenarios": null,
+      "sources": null,
+      "routes": null,
+      "keys": null,
+      "languages": {
+        "en": {
+          "blob": null,
+          "checked": null
+        }
+      }
+    },
+    {
+      "page": "manual/scripted-speech/write",
+      "scenarios": null,
+      "sources": null,
+      "routes": null,
+      "keys": null,
+      "languages": {
+        "en": {
+          "blob": null,
+          "checked": null
+        }
+      }
+    },
+    {
+      "page": "manual/spontaneous-speech/answer",
+      "scenarios": null,
+      "sources": null,
+      "routes": null,
+      "keys": null,
+      "languages": {
+        "en": {
+          "blob": null,
+          "checked": null
+        }
+      }
+    },
+    {
+      "page": "manual/spontaneous-speech/question",
+      "scenarios": null,
+      "sources": null,
+      "routes": null,
+      "keys": null,
+      "languages": {
+        "en": {
+          "blob": null,
+          "checked": null
+        }
+      }
+    },
+    {
+      "page": "manual/spontaneous-speech/record",
+      "scenarios": null,
+      "sources": null,
+      "routes": null,
+      "keys": null,
+      "languages": {
+        "en": {
+          "blob": null,
+          "checked": null
+        }
+      }
+    },
+    {
+      "page": "manual/spontaneous-speech/review",
+      "scenarios": null,
+      "sources": null,
+      "routes": null,
+      "keys": null,
+      "languages": {
+        "en": {
+          "blob": null,
+          "checked": null
+        }
+      }
+    },
+    {
+      "page": "manual/spontaneous-speech/transcribe",
+      "scenarios": null,
+      "sources": null,
+      "routes": null,
+      "keys": null,
+      "languages": {
+        "en": {
+          "blob": null,
+          "checked": null
+        }
+      }
+    },
+    {
+      "page": "manual/spontaneous-speech/validate",
+      "scenarios": null,
+      "sources": null,
+      "routes": null,
+      "keys": null,
+      "languages": {
+        "en": {
+          "blob": null,
+          "checked": null
+        }
+      }
+    }
+  ]
+}
