@@ -56,6 +56,7 @@ On a phone, ① are the steps and ② is the dataset picker.
 - [**Listen**](scripted-speech/listen.md): validate recordings.
 - In Spontaneous Speech: [**Answer**](spontaneous-speech/answer.md) a question out loud, [**Transcribe**](spontaneous-speech/transcribe.md) an answer, or [**Review**](spontaneous-speech/review.md) a transcription.
 - Moderators also use [**Question**](spontaneous-speech/question.md), [**Validate**](spontaneous-speech/validate.md) and [**Record**](spontaneous-speech/record.md).
+- In Code Switching: the same steps, and [**Tag**](code-switching/tag.md) to mark the language of each word. See [Code Switching](code-switching/index.md).
 - The parts every step shares: [the contribution page](common-parts.md#contribution-page).
 - Playing recordings, and what the audio warnings mean: [the player](player.md).
 
