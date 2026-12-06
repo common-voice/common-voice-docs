@@ -18,10 +18,22 @@ These parts are on every page. Other pages link here instead of explaining them 
 
 - Open it with the picture at the top right.
 - ① It shows who you are logged in as.
-- Go to your [**Dashboard**](profile/dashboard.md) or your **Profile**.
+- Go to your [**Dashboard**](profile/dashboard.md) or your [**Profile**](profile/profile.md).
 - Press **Log Out** when you are done.
 
 ![The account menu, ①](../../images/en/manual/common-parts/account-menu-desktop-light.png)
+
+## The menu on a phone {#mobile-menu}
+
+- On a phone or in a narrow window, open the main menu with the button at the top left.
+- ① **Contribute**: pick a section.
+- ② **Datasets**: download datasets, ask for a new one, or see statistics.
+- ③ **About**: about us, guidelines, partners and the application forms.
+- ④ **Platform language**: change the site language.
+- ⑤ **Log Out**. Not logged in? You find **Settings** (theme, contrast and motion) and **Log In / Sign Up** here.
+- Close the menu with the cross at the top.
+
+![The menu on a phone, with Contribute ①, Datasets ②, About ③, the site language ④ and Log Out ⑤](../../images/en/manual/common-parts/mobile-menu-phone-light.png)
 
 ## The site language {#site-language}
 
@@ -39,7 +51,7 @@ These parts are on every page. Other pages link here instead of explaining them 
 - ② Your dataset and how far you are.
 - ③ The item you work on.
 - ④ The buttons for this step.
-- ⑤ Tools: **Guidelines** (the rules), **Shortcuts** (keys), **Tour** (a short walk through the page), the text style button (sans or serif) and **Waveform player** (the look of the player).
+- ⑤ Tools: **Guidelines** (the rules), **Shortcuts** (keys), **Tour** (a short walk through the page), the text style button (sans or serif) and **Waveform player** ([the two looks of the player](player.md#switch)).
 - ⑥ **Report**: tell us about a problem with this item. Key: **R**.
 - ⑦ **Copy link**: copy the address of this page.
 - ⑧ **Documentation**: open the manual for this page.

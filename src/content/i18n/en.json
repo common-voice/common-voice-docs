@@ -1,0 +1,6 @@
+{
+  "stage.planned": "Planned",
+  "stage.introduced": "Introduced in v{{version}}",
+  "stage.updated": "Updated in v{{version}}",
+  "stage.beta": "BETA"
+}

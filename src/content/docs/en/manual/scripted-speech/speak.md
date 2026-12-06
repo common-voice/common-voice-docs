@@ -11,7 +11,7 @@ Read a sentence out loud and send your recording. The parts every contribution p
 - ② Read this sentence out loud.
 - ③ Press **Start recording**, read, then press **Stop**.
 - ④ **Skip** gives you another sentence. Key: **S**.
-- ⑤ **Submit** turns on after you listen to your recording.
+- ⑤ **Submit** sends your recording. For your first one, [listen to the start](../player.md#after-recording) before it turns on.
 
 ![The Speak page, with the recorder ①, the sentence ②, Start recording ③, Skip ④ and Submit ⑤](../../../images/en/manual/scripted-speech/speak-desktop-light.png)
 
@@ -20,6 +20,7 @@ Read a sentence out loud and send your recording. The parts every contribution p
 - ① Press play to hear your recording.
 - ② Not happy? Press **Re-record**.
 - ③ Happy? Press **Submit**.
+- A message under the player? See [what it means](../player.md#warnings). More about [the player](../player.md).
 
 ![The Speak page after recording, with play ①, Re-record ② and Submit ③](../../../images/en/manual/scripted-speech/speak-recorded-desktop-light.png)
 

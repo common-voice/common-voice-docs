@@ -7,12 +7,13 @@ Listen to a recording and say if it matches the sentence. The parts every contri
 
 ## Check a recording {#check}
 
-- ① Press play to hear the recording.
+- ① Press play to hear the recording. More about [the player](../player.md).
 - ② This is the sentence they should read.
 - ③ **Yes**: they read it correctly. Key: **Y**.
 - ④ **No**: they did not. Key: **N**.
 - ⑤ **Skip**: you are not sure. Key: **S**.
-- **Yes** and **No** turn on after you listen to the start of the recording.
+- **No** turns on after you listen to the start of the recording, **Yes** after you listen to all of it.
+- A message by the player? See [what it means](../player.md#listening).
 
 ![The Listen page, with play ①, the sentence ②, Yes ③, No ④ and Skip ⑤](../../../images/en/manual/scripted-speech/listen-desktop-light.png)
 
