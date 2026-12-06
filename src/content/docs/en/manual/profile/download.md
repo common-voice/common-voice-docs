@@ -17,4 +17,4 @@ Your data is yours. Take a copy of it here.
 - New recordings show here within the hour.
 - When a copy is ready, it appears under **Your copies**. Press a part to save it.
 
-![The Download My Data page, with Download profile data ①, the recordings text ② and Request recordings ③](../../../images/en/manual/profile/download-desktop-light.png)
+![The Download my data page, with Download profile data ①, the recordings text ② and Request recordings ③](../../../images/en/manual/profile/download-desktop-light.png)

@@ -19,7 +19,7 @@ Before checking, the app removes spaces at the start and end, and turns several 
 | An amber mark on letters                       | They are from another writing system. This is a warning, and you can still send. |
 | A red character count                          | The text is too long.                                                            |
 | **Invalid sentences** or **Invalid questions** | A line breaks a rule. With several lines, the line numbers follow.               |
-| **Mixed script usage**                         | A line has letters from another writing system.                                  |
+| **Mixed scripts**                              | A line has letters from another writing system.                                  |
 | **This text does not meet the content rules.** | The text breaks a rule. Shown on **Transcribe** and the review pages.            |
 
 A text that is too short gets no mark on its characters.
@@ -52,7 +52,7 @@ Lengths count characters, spaces included. In some writing systems, a mark added
 
 A text needs at least 1 character. Lao and Thai need 2, and Cantonese needs 3.
 
-On **Write**, the **Citation** is needed unless you tick **Self Citation**. It can have up to 1,024 characters.
+On **Write**, the **Citation** is needed unless you tick **Self citation**. It can have up to 1,024 characters.
 
 ## Writing systems {#scripts}
 
@@ -119,7 +119,7 @@ On a review page, you cannot change a sentence or question into one that exists.
 An edit on a review page follows the same rules.
 
 - A text that breaks a rule is not saved.
-- With letters from another writing system, the edit is saved. For the languages in the table of writing systems, it may stay open and say **Some characters look outside this language's script - please double-check.**
+- With letters from another writing system, the edit is saved. For the languages in the table of writing systems, it may stay open and say **Some characters may not belong to the scripts of this dataset. Please check them.**
 - An older text can show marks, if a rule is newer than the text.
 
 ## What the app does not check {#not-checked}

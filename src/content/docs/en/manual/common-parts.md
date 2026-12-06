@@ -19,7 +19,7 @@ These parts are on every page. Other pages link here instead of explaining them 
 - Open it with the picture at the top right.
 - ① It shows who you are logged in as.
 - Go to your [**Dashboard**](profile/dashboard.md) or your [**Profile**](profile/profile.md).
-- Press **Log Out** when you are done.
+- Press **Log out** when you are done.
 
 ![The account menu, ①](../../images/en/manual/common-parts/account-menu-desktop-light.png)
 
@@ -30,10 +30,10 @@ These parts are on every page. Other pages link here instead of explaining them 
 - ② **Datasets**: download datasets, ask for a new one, or see statistics.
 - ③ **About**: about us, guidelines, partners and the application forms.
 - ④ **Platform language**: change the site language.
-- ⑤ **Log Out**. Not logged in? You find **Settings** (theme, contrast and motion) and **Log In / Sign Up** here.
+- ⑤ **Log out**. Not logged in? You find **Settings** (theme, contrast and motion) and **Log in / Sign up** here.
 - Close the menu with the cross at the top.
 
-![The menu on a phone, with Contribute ①, Datasets ②, About ③, the site language ④ and Log Out ⑤](../../images/en/manual/common-parts/mobile-menu-phone-light.png)
+![The menu on a phone, with Contribute ①, Datasets ②, About ③, the site language ④ and Log out ⑤](../../images/en/manual/common-parts/mobile-menu-phone-light.png)
 
 ## The site language {#site-language}
 

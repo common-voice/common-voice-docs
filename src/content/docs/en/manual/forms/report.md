@@ -20,7 +20,7 @@ Sometimes a page fails and cannot say why. You can then send a report to the Com
 - ③ Press **Next**.
 - You can also open an issue on GitHub instead.
 
-![The first step of the report, with what happened ①, the steps to reproduce ② and Next ③](../../../images/en/manual/forms/report-desktop-light.png)
+![The first step of the report, with what happened ①, the steps to repeat the problem ② and Next ③](../../../images/en/manual/forms/report-desktop-light.png)
 
 ## Your device {#device}
 

@@ -10,10 +10,10 @@ Add sentences that people can record. The parts every contribution page shares a
 - ① Type or paste your sentences, one on each line. As a guest you can add one sentence at a time; adding many at once needs an account.
 - ② Choose up to three domains, if they fit. This is optional.
 - ③ Say where the sentences come from.
-- ④ Tick **Self Citation** if you wrote them yourself.
+- ④ Tick **Self citation** if you wrote them yourself.
 - ⑤ Press **Submit**.
 
-![The Write page, with the sentences ①, the domain ②, the citation ③, Self Citation ④ and Submit ⑤](../../../images/en/manual/scripted-speech/write-desktop-light.png)
+![The Write page, with the sentences ①, the domain ②, the citation ③, Self citation ④ and Submit ⑤](../../../images/en/manual/scripted-speech/write-desktop-light.png)
 
 ## Tips {#tips}
 
