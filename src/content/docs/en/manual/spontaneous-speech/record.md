@@ -33,7 +33,7 @@ You get 10 minutes for a question, with no extra time. When it shows **Reservati
 
 ## Record a question again {#again}
 
-When no question is left, the page says so. Press **Re-record recorded questions** to get questions that already have a recording. You can replace a recording after 5 days.
+When no question is left, the page says so. Press **Show the questions you already recorded** to get questions that already have a recording. You can replace a recording after 5 days.
 
 - ① Play the recording the question has now.
 - ② Read the question.
@@ -42,7 +42,7 @@ When no question is left, the page says so. Press **Re-record recorded questions
 
 ![The Record page for a question with a recording, with its play button ①, the question ②, Start recording ③ and Submit ④](../../../images/en/manual/spontaneous-speech/record-again-desktop-light.png)
 
-Questions you skipped come back after 5 days, with **Continue with Skipped**.
+Questions you skipped come back after 5 days, with **Continue with skipped**.
 
 ## Tips {#tips}
 

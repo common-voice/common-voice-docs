@@ -20,6 +20,6 @@ Add the languages you speak. This helps others know how you can help. It does no
 
 ## Add and save {#save}
 
-- Under your languages, press **Add Language** to add another.
+- Under your languages, press **Add a language** to add another.
 - Press **Save** when you are done.
 - To change the language of the site, use [the site language](../common-parts.md#site-language).

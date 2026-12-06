@@ -23,7 +23,7 @@ flowchart TD
 | Sound processing   | Asks the browser for echo cancellation, noise suppression and automatic volume, one channel, at 48 kHz. Your device decides the result. |
 | Format             | MP4 with AAC on Apple devices. WebM with Opus in most other browsers, or Ogg or MP4 where WebM does not work.                           |
 | Bit rate           | Asks for 128 kbit/s. The device decides.                                                                                                |
-| Warm-up            | Shows **Getting ready…** for at least 1.5 seconds when it has just opened the microphone.                                               |
+| Warm-up            | Shows **Preparing…** for at least 1.5 seconds when it has just opened the microphone.                                                   |
 | Between recordings | Keeps the microphone open for up to 2 minutes. It closes it sooner if you leave the tab or the window.                                  |
 | Several tabs       | Only one tab can use the microphone at a time.                                                                                          |
 | Level bar          | Shows the loudest point of each short moment: yellow under 15% of the highest possible level, green up to 85%, red above.               |

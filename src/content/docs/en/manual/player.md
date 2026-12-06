@@ -100,7 +100,7 @@ The advanced player on **Transcribe** and **Review** has two more tools.
 
 ## While you record {#recording}
 
-Wait while **Getting ready…** shows, then speak. The recorder on **Speak**, **Answer** and **Record** shows how loud you are.
+Wait while **Preparing…** shows, then speak. The recorder on **Speak**, **Answer** and **Record** shows how loud you are.
 
 | The level bar reaches | It means  | What to do                     |
 | --------------------- | --------- | ------------------------------ |
@@ -124,17 +124,17 @@ On **Speak**, **Answer** and **Record**, one message shows at a time under the p
 
 Fix the cause, then press **Try again**, or **Skip** the item. When the microphone is blocked, change the setting and reload the page.
 
-| Message                                                                                                | When                                                                 | What to do                                                                       |
-| ------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
-| **You must allow microphone access.**                                                                  | Your browser blocks the microphone for this site.                    | Allow the microphone in your browser's site settings for this page, then reload. |
-| **No microphone found.**                                                                               | The browser finds no microphone.                                     | Connect one, then try again.                                                     |
-| **Your microphone could not be started. Close any other tab or app that is using it, then try again.** | Another tab or app may be using it.                                  | Close it, then try again.                                                        |
-| **The recording was too short.**                                                                       | Under 1 second on **Speak**, 2 seconds on **Answer** and **Record**. | Press **Stop** after you finish speaking.                                        |
-| **The recording was too long.**                                                                        | It reached 25 seconds on **Speak**, or 1 minute on **Record**.       | Read at your usual pace, and press **Stop** when you finish.                     |
-| **No audio was captured. Please check your microphone and try again.**                                 | No sound reached the app.                                            | Check that the microphone is on and that the right one is selected.              |
-| **The recording was cut off. Please record it again.**                                                 | Part of the recording is missing.                                    | Record again, and keep the page open until you press **Stop**.                   |
-| **Unable to determine audio format. Please try using a different browser.**                            | The app cannot use the audio your browser makes.                     | Use another browser.                                                             |
-| **Something went wrong with the recording. Try again.**                                                | Any other fault.                                                     | Try again. If it happens again, reload the page or use another browser.          |
+| Message                                                                                            | When                                                                 | What to do                                                                       |
+| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
+| **You must allow microphone access.**                                                              | Your browser blocks the microphone for this site.                    | Allow the microphone in your browser's site settings for this page, then reload. |
+| **No microphone found.**                                                                           | The browser finds no microphone.                                     | Connect one, then try again.                                                     |
+| **Your microphone could not be started. Close any other tab or app that uses it. Then try again.** | Another tab or app may be using it.                                  | Close it, then try again.                                                        |
+| **The recording was too short.**                                                                   | Under 1 second on **Speak**, 2 seconds on **Answer** and **Record**. | Press **Stop** after you finish speaking.                                        |
+| **The recording was too long.**                                                                    | It reached 25 seconds on **Speak**, or 1 minute on **Record**.       | Read at your usual pace, and press **Stop** when you finish.                     |
+| **No audio was captured. Please check your microphone and try again.**                             | No sound reached the app.                                            | Check that the microphone is on and that the right one is selected.              |
+| **The recording is not complete. Please record it again.**                                         | Part of the recording is missing.                                    | Record again, and keep the page open until you press **Stop**.                   |
+| **Unable to determine audio format. Please try using a different browser.**                        | The app cannot use the audio your browser makes.                     | Use another browser.                                                             |
+| **The recording failed. Please try again.**                                                        | Any other fault.                                                     | Try again. If it happens again, reload the page or use another browser.          |
 
 ### Your browser cannot record {#unsupported}
 
@@ -150,20 +150,20 @@ These messages take the place of the recorder.
 
 Play your recording first. Of these warnings, only **The recording was too quiet.** turns **Submit** off. The others are advice: listen, then decide.
 
-| Message                                                                             | When                                                      | What to do                                                        |
-| ----------------------------------------------------------------------------------- | --------------------------------------------------------- | ----------------------------------------------------------------- |
-| **The recording was too quiet.**                                                    | Your voice barely reaches the microphone.                 | Move closer, or turn the microphone level up, then **Re-record**. |
-| **Almost no speech was recorded. Check your microphone, then record again.**        | No clear speech is found.                                 | Check the microphone, then **Re-record**.                         |
-| **The recording is too loud and may be distorted - move back from the microphone.** | The sound is at its highest for much of the recording.    | Move back, or turn the microphone level down, then **Re-record**. |
-| **The recording has pops or crackles.**                                             | Sudden clicks are found. This check can be wrong.         | If you hear them, check the cable or headset, then **Re-record**. |
-| **Too much background noise - try recording somewhere quieter.**                    | The background is loud, or close to your voice.           | Find a quieter place or move closer, then **Re-record**.          |
-| **Your microphone may have a problem.**                                             | The signal from the microphone looks faulty.              | Reconnect it or use another one, then **Re-record**.              |
-| **Error while playing audio file.**                                                 | Your recording does not play on this device.              | **Re-record**. If it happens again, use another browser.          |
-| **That was very short for this sentence. Did you read all of it?**                  | **Speak** only: the speech is too short for the sentence. | If words are missing, **Re-record**.                              |
-| **That was very slow for this sentence. Check for a long pause in the middle.**     | **Speak** only: the speech is very long for the sentence. | If there is a long pause, **Re-record**.                          |
-| "Stopped at the 10-minute limit. Listen, then send it or record again."             | **Answer** only: the recording reached the limit.         | Listen, then **Submit** or **Re-record**.                         |
+| Message                                                                                 | When                                                      | What to do                                                        |
+| --------------------------------------------------------------------------------------- | --------------------------------------------------------- | ----------------------------------------------------------------- |
+| **The recording was too quiet.**                                                        | Your voice barely reaches the microphone.                 | Move closer, or turn the microphone level up, then **Re-record**. |
+| **Almost no speech was recorded. Check your microphone, then record again.**            | No clear speech is found.                                 | Check the microphone, then **Re-record**.                         |
+| **The recording is too loud and may sound unclear. Move farther from the microphone.**  | The sound is at its highest for much of the recording.    | Move back, or turn the microphone level down, then **Re-record**. |
+| **The recording has pops or crackles.**                                                 | Sudden clicks are found. This check can be wrong.         | If you hear them, check the cable or headset, then **Re-record**. |
+| **There is too much background noise. Record in a quieter place.**                      | The background is loud, or close to your voice.           | Find a quieter place or move closer, then **Re-record**.          |
+| **Your microphone may have a problem.**                                                 | The signal from the microphone looks faulty.              | Reconnect it or use another one, then **Re-record**.              |
+| **Error while playing audio file.**                                                     | Your recording does not play on this device.              | **Re-record**. If it happens again, use another browser.          |
+| **That was very short for this sentence. Did you read all of it?**                      | **Speak** only: the speech is too short for the sentence. | If words are missing, **Re-record**.                              |
+| **The recording is very long for this sentence. Check for a long pause in the middle.** | **Speak** only: the speech is very long for the sentence. | If there is a long pause, **Re-record**.                          |
+| "Stopped at the 10-minute limit. Listen, then send it or record again."                 | **Answer** only: the recording reached the limit.         | Listen, then **Submit** or **Re-record**.                         |
 
-Your first recording after you open the site shows **Listen to the start of your first recording and check there are no audio problems before sending it.** Press **Close**, then play the first 10 seconds, or all of a shorter recording. Until then **Submit** is off, and you cannot move around in the recording.
+Your first recording after you open the site shows **Listen to the start of your first recording. Check that it has no audio problems. Then send it.** Press **Close**, then play the first 10 seconds, or all of a shorter recording. Until then **Submit** is off, and you cannot move around in the recording.
 
 ![The Speak page after a quiet recording, with the warning ①, Re-record ② and Submit, which is off ③](../../images/en/manual/player/quiet-recording-desktop-light.png)
 
@@ -184,11 +184,11 @@ On **Listen**, **Yes** and **No** are off while a recording does not load. If yo
 
 **Record** keeps nothing to send later: **Submit** is off while you are offline.
 
-| Message                                                                                                                   | When                                                       | What to do                                                           |
-| ------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------- | -------------------------------------------------------------------- |
-| **Your offline space is full**                                                                                            | You are offline, and the device cannot keep the recording. | Go online, then **Submit**, or free some space on the device.        |
-| **This browser cannot store recordings, so this one is only on this page. Reconnect and send it before closing the tab.** | You are offline, and the browser cannot store it.          | Keep the tab open, go online, then **Submit**.                       |
-| **Sorry, something went wrong**                                                                                           | The recording could not be sent.                           | If it is still there, **Submit** again. If it is gone, record again. |
-| **That recording was too large to send. Please record a shorter one.**                                                    | The file is too big.                                       | Record a shorter one.                                                |
-| **Your browser produced audio we could not read. Try another browser.**                                                   | In the box **Your contribution was not sent**.             | Use another browser.                                                 |
-| **This dataset is not accepting contributions**                                                                           | In the same box.                                           | Press **Overview**, then pick another dataset.                       |
+| Message                                                                                                                               | When                                                       | What to do                                                           |
+| ------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------- | -------------------------------------------------------------------- |
+| **Your offline space is full**                                                                                                        | You are offline, and the device cannot keep the recording. | Go online, then **Submit**, or free some space on the device.        |
+| **This browser cannot save recordings. This recording is not saved on this device. Reconnect and send it before you close this tab.** | You are offline, and the browser cannot store it.          | Keep the tab open, go online, then **Submit**.                       |
+| **Sorry, something went wrong**                                                                                                       | The recording could not be sent.                           | If it is still there, **Submit** again. If it is gone, record again. |
+| **Your recording file is too large to upload. Please try recording a shorter clip.**                                                  | The file is too big.                                       | Record a shorter one.                                                |
+| **Your browser produced audio we could not read. Try another browser.**                                                               | In the box **Your contribution was not sent**.             | Use another browser.                                                 |
+| **This dataset is not accepting contributions**                                                                                       | In the same box.                                           | Press **Overview**, then pick another dataset.                       |
