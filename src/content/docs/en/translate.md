@@ -68,6 +68,10 @@ show the same thing. Keep what each example is there to show.
 - **Images without words**, such as logos, are shared by every language. Leave their paths as they are.
 - **Diagrams** are written as text inside the page. Translate their labels like any other text.
 
+## The site's own words {#site-words}
+
+A few words are added by the site, not written in a page: the "Planned" or version line under a manual page's title, and the "BETA" mark. To translate them, copy `src/content/i18n/en.json` to a file named with your language's code, such as `fr.json`, in the same folder, and translate the text on the right. Leave `{{version}}` as it is.
+
 ## When the English page changes {#when-english-changes}
 
 The site does not warn you when the English page is edited after you translated it, so check from time to

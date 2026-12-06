@@ -1,0 +1,32 @@
+---
+// The page title with its stage: BETA above it for a page in Beta, and the stage line under it.
+import Default from '@astrojs/starlight/components/PageTitle.astro'
+import { Badge } from '@astrojs/starlight/components'
+import { pageKey, stageLine, stageOf } from '../stages/stages.mjs'
+
+const { id, locale } = Astro.locals.starlightRoute
+const record = stageOf(pageKey(id, locale))
+const line = record && stageLine(record)
+---
+
+{
+  record?.stage === 'beta' && (
+    <p class="stage-mark">
+      <Badge text={Astro.locals.t('stage.beta')} variant="caution" size="large" />
+    </p>
+  )
+}
+<Default><slot /></Default>
+{line && <p class="stage-line">{Astro.locals.t(line.key, line.values)}</p>}
+
+<style>
+  .stage-mark {
+    margin-top: 1rem;
+  }
+
+  .stage-line {
+    margin-top: 0.5rem;
+    font-size: var(--sl-text-sm);
+    color: var(--sl-color-gray-3);
+  }
+</style>

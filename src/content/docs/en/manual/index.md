@@ -23,7 +23,7 @@ You can start without an account. As a guest, in a Scripted Speech dataset relea
 
 ![The Contribute page, with the menu ① and the section cards ②](../../images/en/manual/start-here/contribute-desktop-light.png)
 
-On a phone, ① opens the menu and ② is a section card.
+On a phone, ① opens [the menu](common-parts.md#mobile-menu) and ② is a section card.
 
 ![The Contribute page on a phone, with the menu button ① and a section card ②](../../images/en/manual/start-here/contribute-phone-light.png)
 
@@ -34,7 +34,7 @@ On a phone, ① opens the menu and ② is a section card.
 - **Code Switching**: speak across two languages in one turn.
 - **Asynchronous Conversations**: reply to others in moderated, topic-bound rooms.
 
-Scripted Speech and Spontaneous Speech are open now. Code Switching and Asynchronous Conversations are opening soon.
+Scripted Speech and Spontaneous Speech come first. Code Switching and Asynchronous Conversations follow.
 
 ## Step 4: Pick a dataset {#dataset}
 
@@ -54,13 +54,16 @@ On a phone, ① are the steps and ② is the dataset picker.
 - [**Review**](scripted-speech/review.md): review sentences.
 - [**Speak**](scripted-speech/speak.md): record yourself reading sentences.
 - [**Listen**](scripted-speech/listen.md): validate recordings.
-- In Spontaneous Speech: [**Answer**](spontaneous-speech/answer.md) a question out loud, or [**Transcribe**](spontaneous-speech/transcribe.md) an answer.
-- Moderators also use [**Question**](spontaneous-speech/question.md) and [**Validate**](spontaneous-speech/validate.md).
+- In Spontaneous Speech: [**Answer**](spontaneous-speech/answer.md) a question out loud, [**Transcribe**](spontaneous-speech/transcribe.md) an answer, or [**Review**](spontaneous-speech/review.md) a transcription.
+- Moderators also use [**Question**](spontaneous-speech/question.md), [**Validate**](spontaneous-speech/validate.md) and [**Record**](spontaneous-speech/record.md).
 - The parts every step shares: [the contribution page](common-parts.md#contribution-page).
+- Playing recordings, and what the audio warnings mean: [the player](player.md).
 
 ## Good to know {#good-to-know}
 
 - The bar at the bottom of every page shows your points and your connection: [the status bar](common-parts.md#status-bar).
+- Your name, picture and settings are on [your profile](profile/profile.md).
 - Your numbers are on [the dashboard](profile/dashboard.md); your languages are on [your languages page](profile/languages.md).
 - Need help? [Contact us](forms/contact.md).
+- A page failed? [Report a problem](forms/report.md).
 - Your account menu is at the top right: [the account menu](common-parts.md#account-menu).

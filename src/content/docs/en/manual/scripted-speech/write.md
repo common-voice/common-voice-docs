@@ -20,3 +20,4 @@ Add sentences that people can record. The parts every contribution page shares a
 - Add only sentences that anyone may use: public domain.
 - Keep them short and easy to read out loud.
 - Rules for sentences: [Sentence Collection](../../contribute/guidelines/sentences.md).
+- A sentence is marked or refused: [Text checks](../advanced/text-checks.md#common).
