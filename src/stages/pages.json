@@ -12,6 +12,8 @@
   "manual/spontaneous-speech/question": { "stage": "planned" },
   "manual/spontaneous-speech/validate": { "stage": "planned" },
   "manual/spontaneous-speech/record": { "stage": "planned" },
+  "manual/code-switching": { "stage": "planned" },
+  "manual/code-switching/tag": { "stage": "planned" },
   "manual/profile/profile": { "stage": "planned" },
   "manual/profile/languages": { "stage": "planned" },
   "manual/profile/dashboard": { "stage": "planned" },

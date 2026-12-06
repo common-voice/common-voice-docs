@@ -66,6 +66,10 @@ export default defineConfig({
               ],
             },
             {
+              label: 'Code Switching',
+              items: ['manual/code-switching', 'manual/code-switching/tag'],
+            },
+            {
               label: 'Your profile',
               items: [
                 'manual/profile/profile',
